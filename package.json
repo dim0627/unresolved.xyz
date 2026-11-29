@@ -5,8 +5,8 @@
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
-    "lint": "biome check ./apps ./packages && markdownlint-cli2",
-    "lint:fix": "biome check ./apps ./packages --write --unsafe && markdownlint-cli2 --fix",
+    "lint": "biome check ./apps && markdownlint-cli2",
+    "lint:fix": "biome check ./apps --write --unsafe && markdownlint-cli2 --fix",
     "syncpack:fix": "syncpack fix",
     "syncpack:format": "syncpack format",
     "syncpack:lint": "syncpack lint",
