@@ -18,9 +18,9 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@tailwindcss/vite": "^4.3.5",
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "wrangler": "^4.168.0"
+    "wrangler": "^4.170.0"
   }
 }
