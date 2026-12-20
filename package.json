@@ -13,11 +13,11 @@
     "test": "turbo run test"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "lefthook": "^2.3.2",
+    "@biomejs/biome": "2.6.11",
+    "lefthook": "^2.3.3",
     "markdownlint-cli2": "^0.24.2",
     "syncpack": "15.5.0",
-    "turbo": "^2.11.14"
+    "turbo": "^2.11.16"
   },
   "engines": {
     "node": ">=18.10.0"
