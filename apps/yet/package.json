@@ -10,10 +10,10 @@
     "start": "wrangler dev"
   },
   "dependencies": {
-    "@astrojs/markdown-satteri": "^0.5.0",
+    "@astrojs/markdown-satteri": "^0.5.1",
     "@fontsource/outfit": "^5.3.1",
-    "astro": "^7.5.2",
-    "lucide-static": "^1.93.0"
+    "astro": "^7.5.3",
+    "lucide-static": "^1.96.0"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
