@@ -23,6 +23,6 @@
     "@types/node": "^26.6.12",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "wrangler": "^4.174.0"
+    "wrangler": "^4.177.0"
   }
 }
